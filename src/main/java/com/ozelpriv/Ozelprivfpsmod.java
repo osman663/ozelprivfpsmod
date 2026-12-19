@@ -50,9 +50,7 @@ public class Ozelprivfpsmod implements ModInitializer {
                     sp.requestTeleport(sp.getX() + delta.x, sp.getY() + delta.y, sp.getZ() + delta.z);
                     sp.setVelocity(dir.multiply(0.6));
                     sp.velocityModified = true;
-                    if (!sp.getAbilities().creativeMode) {
-                        stack.decrement(1);
-                    }
+                    
                 }
                 return true;
             }
